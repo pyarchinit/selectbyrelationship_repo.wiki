@@ -8,4 +8,4 @@ Anything in 3 steps:
 
 Now you can select records between many related tables.
 
-You can see an example in this videotutorial by Salvatore Fiandaca: [Go to the videotutoria](https://www.youtube.com/watch?v=4lXRnsMO-qI)
+You can see an example in this videotutorial by Salvatore Fiandaca: [Go to the videotutorial](https://www.youtube.com/watch?v=4lXRnsMO-qI)
